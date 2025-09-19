@@ -1,0 +1,16 @@
+[user]
+	name = beckitrue
+	email = 3496219+beckitrue@users.noreply.github.com
+[credential]
+	credentialStore = cache
+	helper = cache --timeout 7200
+[init]
+	defaultBranch = main
+[core]
+	excluesFile = ignore
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
